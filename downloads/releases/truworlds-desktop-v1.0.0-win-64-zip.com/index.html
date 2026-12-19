@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>TruWorlds Desktop (Unofficial) – Download v1.0.0 for Windows</title>
+
+  <!--
+    BEFORE UPLOADING, search this file for "FILL IN" and replace:
+      1. The SHA-256 hash (Get-FileHash in PowerShell)
+      2. The file size
+    Also check that the GitHub links match your real repo and release.
+    The canonical URL below matches the address you gave me; a cleaner one would be
+    /downloads/releases/truworlds-desktop-v1.0.0/ (change it here too if you rename).
+  -->
+  <link rel="canonical" href="https://eclipseinteractives.com/downloads/releases/truworlds-desktop-v1.0.0-win-64-zip.com">
+
+  <meta name="description" content="Download TruWorlds Desktop v1.0.0 for Windows. An unofficial, open-source community app that opens the TruWorlds website in its own fullscreen window.">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TruWorlds Desktop (Unofficial) – Download for Windows">
+  <meta property="og:description" content="An unofficial, open-source community app that opens TruWorlds in its own fullscreen window. Requires the official TruWorlds launcher.">
+  <meta property="og:url" content="https://eclipseinteractives.com/downloads/releases/truworlds-desktop-v1.0.0-win-64-zip.com">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="TruWorlds Desktop (Unofficial) – Download for Windows">
+  <meta name="twitter:description" content="An unofficial, open-source community app that opens TruWorlds in its own fullscreen window.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "TruWorlds Desktop (Unofficial)",
+    "description": "Unofficial community desktop app that opens the TruWorlds website in its own window.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows 10, Windows 11",
+    "softwareVersion": "1.0.0",
+    "downloadUrl": "https://github.com/MurphySheppard/truworlds-desktop/releases/download/v1.0.0/TruWorlds-Desktop-v1.0.0-win-x64.zip",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #000;
+      --text: #f2f2f2;
+      --muted: #8f8f99;
+      --line: #25252b;
+      --accent: #0b63ff;
+      --accent-hover: #3a82ff;
+      --notice: #e8b04a;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--bg);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-text-size-adjust: 100%;
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 56px 20px 72px;
+    }
+    h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.25rem; margin: 48px 0 12px; }
+    p { margin: 0 0 14px; }
+    a { color: var(--accent-hover); }
+    a:focus-visible, summary:focus-visible, .btn:focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: 3px;
+    }
+
+    .hero { text-align: center; }
+    .lead { color: var(--muted); font-size: 1.1rem; margin-bottom: 28px; }
+
+    .notice {
+      text-align: left;
+      border: 1px solid var(--notice);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 0 0 32px;
+      font-size: 0.95rem;
+    }
+    .notice strong { color: var(--notice); }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      font-size: 1.1rem;
+      text-decoration: none;
+      padding: 15px 34px;
+      border-radius: 10px;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .facts { color: var(--muted); font-size: 0.95rem; margin: 16px 0 0; }
+
+    ol, ul { padding-left: 1.3rem; margin: 0 0 14px; }
+    li { margin-bottom: 8px; }
+
+    code, .hash {
+      font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+      font-size: 0.9rem;
+    }
+    .hash {
+      display: block;
+      background: #0e0e12;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px 14px;
+      overflow-wrap: anywhere;
+      user-select: all;
+      margin: 0 0 14px;
+    }
+    pre.hash { white-space: pre-wrap; margin-top: 0; }
+
+    details { border-top: 1px solid var(--line); padding: 12px 0; }
+    details:last-of-type { border-bottom: 1px solid var(--line); }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { margin: 10px 0 0; color: #d0d0d6; }
+
+    footer { margin-top: 56px; color: var(--muted); font-size: 0.85rem; }
+    footer p { margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <h1>TruWorlds Desktop</h1>
+      <p class="lead">An unofficial community app that opens TruWorlds in its own fullscreen window.</p>
+
+      <div class="notice">
+        <p><strong>This is not an official TruWorlds app.</strong> It was made by a player, not by TruWorlds or its owners, Gameverse Interactive. It wraps the real website, truworlds.com, and you still need the official TruWorlds launcher to play games.</p>
+      </div>
+
+      <a class="btn" href="https://github.com/MurphySheppard/truworlds-desktop/releases/download/v1.0.0/TruWorlds-Desktop-v1.0.0-win-x64.zip" rel="noopener">Download for Windows</a>
+      <p class="facts">Version 1.0.0 for Windows 10 and 11 (64-bit). Free. File size: about FILL IN MB.<br>
+      Hosted on GitHub, so the download comes straight from the open-source project.</p>
+    </header>
+
+    <h2>What it does</h2>
+    <ul>
+      <li>Opens TruWorlds in a dedicated window that starts fullscreen. Press <code>F11</code> to switch between fullscreen and windowed.</li>
+      <li>Passes the Play button to the official TruWorlds launcher, so games start the same way they do in your browser.</li>
+      <li>Opens links to other websites in your default browser.</li>
+    </ul>
+    <p>It doesn’t run games itself, and it won’t make them faster or lighter on memory. Games run in the launcher, as before.</p>
+
+    <h2>Install</h2>
+    <ol>
+      <li>Install the TruWorlds launcher first. On truworlds.com, press Play on any world and choose <strong>Download for Windows</strong> if asked. Check that games start from your normal browser.</li>
+      <li>Download the zip above, right-click it, and choose <strong>Extract All</strong>. Don’t run the app from inside the zip.</li>
+      <li>Open <strong>TruWorlds Desktop.exe</strong>. Keep the whole extracted folder together, and keep the file name as it is.</li>
+      <li>If Windows shows “Windows protected your PC”, choose <strong>More info</strong>, then <strong>Run anyway</strong>. This appears because the app isn’t signed with a paid certificate.</li>
+      <li>Sign in on the TruWorlds page, the same way you would in a browser.</li>
+    </ol>
+
+    <h2>Check your download</h2>
+    <p>The SHA-256 hash of <code>TruWorlds-Desktop-v1.0.0-win-x64.zip</code> should be:</p>
+    <code class="hash">FILL IN SHA-256 HASH</code>
+    <p>To see the hash of your copy, open PowerShell in the folder where you saved the zip and run:</p>
+    <pre class="hash">Get-FileHash .\TruWorlds-Desktop-v1.0.0-win-x64.zip -Algorithm SHA256</pre>
+    <p>If the two don’t match, delete the file and download it again from this page.</p>
+
+    <h2>Privacy and safety</h2>
+    <ul>
+      <li>You sign in on the real truworlds.com page inside the app window. Your password goes straight to TruWorlds over HTTPS.</li>
+      <li>The app’s code doesn’t read, store, or send your password, and it has no analytics or tracking.</li>
+      <li>Like any browser, the app keeps your login session on your PC, in its own folder under <code>%AppData%</code>. It’s separate from Chrome and Edge, so you sign in separately. Log out to end the session.</li>
+      <li>The full source code is public, so you can read exactly what the app does: <a href="https://github.com/MurphySheppard/truworlds-desktop" rel="noopener">github.com/MurphySheppard/truworlds-desktop</a>.</li>
+    </ul>
+
+    <h2>Troubleshooting</h2>
+    <details>
+      <summary>“Download TruWorlds before you can play” appears</summary>
+      <p>The launcher isn’t installed or needs reinstalling. Install it from the TruWorlds website, confirm games start in your normal browser, then try the app again.</p>
+    </details>
+    <details>
+      <summary>The app closes when a game starts</summary>
+      <p>Keep the file name <strong>TruWorlds Desktop.exe</strong>. A copy named <code>TruWorlds.exe</code> can conflict with the launcher.</p>
+    </details>
+    <details>
+      <summary>Play does nothing</summary>
+      <p>Close every copy of the app, including any in the system tray or Task Manager, then open it once and try again. The app only allows one window at a time.</p>
+    </details>
+    <details>
+      <summary>Windows blocks the app with no “Run anyway” option</summary>
+      <p>Smart App Control, if it’s turned on, can block unsigned apps completely. Turning it off is permanent and is your decision, so only do it if you’re comfortable with that. Otherwise, use TruWorlds in your browser.</p>
+    </details>
+    <details>
+      <summary>Problems with a game, your account, or the launcher</summary>
+      <p>Contact TruWorlds support. This app can’t fix those. For problems with the app itself, <a href="https://github.com/MurphySheppard/truworlds-desktop/issues" rel="noopener">open an issue on GitHub</a>.</p>
+    </details>
+
+    <footer>
+      <p>Windows only for now. Mac and Linux versions aren’t available.</p>
+      <p>TruWorlds Desktop is not affiliated with, endorsed by, or sponsored by TruWorlds or Gameverse Interactive. TruWorlds and related names, logos, and content belong to their respective owners. Use at your own risk.</p>
+    </footer>
+  </main>
+</body>
+</html>
