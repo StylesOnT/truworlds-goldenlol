@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>TruWorlds Desktop (Unofficial) – Screenshots</title>
+  <meta name="description" content="Screenshots of TruWorlds Desktop, an unofficial community app that opens TruWorlds in its own fullscreen window.">
+  <meta name="robots" content="index, follow">
+
+  <style>
+    :root {
+      --bg: #000;
+      --text: #f2f2f2;
+      --muted: #8f8f99;
+      --line: #25252b;
+      --link: #3a82ff;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--bg);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-text-size-adjust: 100%;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    header { text-align: center; margin-bottom: 36px; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); margin: 0 0 12px; }
+    a { color: var(--link); }
+    a:focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: 3px;
+    }
+
+    #gallery { display: grid; gap: 24px; }
+    #gallery a { display: block; line-height: 0; }
+    #gallery img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    #status { text-align: center; color: var(--muted); }
+
+    footer { margin-top: 48px; text-align: center; color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>TruWorlds Desktop screenshots</h1>
+      <p class="sub">An unofficial community app that opens TruWorlds in its own window.</p>
+      <p><a href="index.html">Back to the download page</a></p>
+    </header>
+
+    <div id="gallery"></div>
+    <p id="status">Loading screenshots…</p>
+    <noscript><p id="status-noscript">Turn on JavaScript to see the screenshots.</p></noscript>
+
+    <footer>
+      <p>Not affiliated with, endorsed by, or sponsored by TruWorlds or Gameverse Interactive. TruWorlds and related names, logos, and content belong to their respective owners.</p>
+    </footer>
+  </main>
+
+  <script>
+    // Loads image1.png, image2.png, ... from this page's folder.
+    // It stops at the first number that doesn't exist, so keep the numbering unbroken.
+    (function () {
+      var MAX = 30;
+      var gallery = document.getElementById('gallery');
+      var status = document.getElementById('status');
+      var found = 0;
+
+      function done() {
+        if (found === 0) {
+          status.textContent = 'No screenshots yet. Add image1.png, image2.png, and so on to the same folder as this page.';
+        }
+      }
+
+      function next(n) {
+        if (n > MAX) { done(); return; }
+        var file = 'image' + n + '.png';
+        var img = new Image();
+        img.onload = function () {
+          var link = document.createElement('a');
+          link.href = file;
+          link.target = '_blank';
+          link.rel = 'noopener';
+          img.alt = 'TruWorlds Desktop screenshot ' + n;
+          link.appendChild(img);
+          gallery.appendChild(link);
+          status.hidden = true;
+          found++;
+          next(n + 1);
+        };
+        img.onerror = done;
+        img.src = file;
+      }
+
+      next(1);
+    })();
+  </script>
+</body>
+</html>
